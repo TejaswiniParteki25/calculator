@@ -9,3 +9,15 @@ e=x%y
 f=x**y 
 print(f"addition: {a} \nsubtraction : {b} \nmultiplication {c} \ndivision : {d} \nmodulus :{e} \nexponentiation {f}" , sep="\n")
  
+#Write a function that accepts a list of numbers and returns the largest number without using max().
+def largest_num(num):
+    num.sort()
+    return num[-1]
+num = []
+x = int(input("how many numbers you want to add ?"))
+for i in range(x):
+    val=(int(input("enter the numbers -----")))
+    num.append(val)
+L_N = largest_num(num)    
+print ("list of numbers given:", num)
+print("largest number", L_N)
