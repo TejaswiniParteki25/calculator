@@ -1,4 +1,4 @@
-#calculate basic functions for the  given numbers. version 2 
+###calculate basic functions for the  given numbers. version 2 
 x = float(input("enter first num = "))
 y = float(input("enter second num = "))
 a = x+y
@@ -21,3 +21,13 @@ for i in range(x):
 L_N = largest_num(num)    
 print ("list of numbers given:", num)
 print("largest number", L_N)
+#calculate perentage
+def percentage(per):
+    return per/100
+    
+per = []
+x = float(input("ener the number to calcultae percentage = "))
+per.append(x)
+
+result = percentage(per[0])
+print ("percentage :", result)
